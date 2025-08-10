@@ -33,3 +33,4 @@ data/vectorstore/
 # Logs
 *.log
 logs/
+.env
