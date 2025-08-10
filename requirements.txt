@@ -1,0 +1,25 @@
+# Web framework & config
+Flask==3.0.3
+python-dotenv
+
+# LangChain core + integrations
+langchain==0.2.12
+langchain-community==0.2.11
+langchain-openai==0.1.22
+langchain-text-splitters==0.2.2
+
+# Embeddings & vector store
+faiss-cpu==1.8.0.post1
+sentence-transformers==3.0.1
+numpy==1.26.4
+
+# Tokenization for chunking
+tiktoken==0.7.0
+
+# PDF parsing
+PyMuPDF==1.24.9
+pdfplumber==0.11.4
+
+# Utils
+pydantic==2.8.2
+tqdm==4.66.4

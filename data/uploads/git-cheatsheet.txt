@@ -1,0 +1,187 @@
+GIT CHEAT SHEET
+
+Gi is he free and open source dis ribu ed version con rol sys em ha 's responsible for every hing Gi Hub rela ed ha happens locally on your compu er. This chea shee fea ures he mos impor an and commonly used Gi commands for easy reference.
+
+INSTALLATION & GUIS Wi h pla form specific ins allers for Gi , Gi Hub also provides he ease of s aying up- o-da e wi h he la es releases of he command line ool while providing a graphical user in erface for day- o-day in erac ion, review, and reposi ory synchroniza ion.
+
+STAGE & SNAPSHOT Working wi h snapsho s and he Gi s aging area
+
+gi s a us
+
+show modified files in working direc ory, s aged for your nex commi 
+
+Gi Hub for Windows h ps://windows.gi hub.com
+
+gi add [file]
+
+add a file as i looks now o your nex commi (s age)
+
+Gi Hub for Mac h ps://mac.gi hub.com
+
+gi rese [file]
+
+uns age a file while re aining he changes in working direc ory
+
+For Linux and Solaris pla forms, he la es release is available on he official Gi web si e.
+
+gi diff
+
+Gi for All Pla forms h p://gi -scm.com
+
+diff of wha is changed bu no s aged
+
+gi diff --s aged
+
+diff of wha is s aged bu no ye commi ed
+
+SETUP Configuring user informa ion used across all local reposi ories
+
+gi commi -m “[descrip ive message]”
+
+commi your s aged con en as a new commi snapsho 
+
+gi config --global user.name “[firs name las name]”
+
+se a name ha is iden ifiable for credi when review version his ory
+
+BRANCH & MERGE Isola ing work in branches, changing con ex , and in egra ing changes
+
+gi config --global user.email “[valid-email]”
+
+se an email address ha will be associa ed wi h each his ory marker
+
+gi branch
+
+gi config --global color.ui au o
+
+lis your branches. a * will appear nex o he curren ly ac ive branch
+
+se au oma ic command line coloring for Gi for easy reviewing
+
+gi branch [branch-name]
+
+crea e a new branch a he curren commi 
+
+SETUP & INIT Configuring user informa ion, ini ializing and cloning reposi ories
+
+gi checkou 
+
+swi ch o ano her branch and check i ou in o your working direc ory
+
+gi ini 
+
+gi merge [branch]
+
+ini ialize an exis ing direc ory as a Gi reposi ory
+
+merge he specified branch’s his ory in o he curren one
+
+gi clone [url]
+
+gi log
+
+re rieve an en ire reposi ory from a hos ed loca ion via URL
+
+show all commi s in he curren branch’s his ory
+
+INSPECT & COMPARE Examining logs, diffs and objec informa ion
+
+SHARE & UPDATE Re rieving upda es from ano her reposi ory and upda ing local repos
+
+gi log
+
+gi remo e add [alias] [url]
+
+show he commi his ory for he curren ly ac ive branch
+
+add a gi URL as an alias
+
+gi log branchB..branchA
+
+gi fe ch [alias]
+
+show he commi s on branchA ha are no on branchB
+
+fe ch down all he branches from ha Gi remo e
+
+gi log --follow [file]
+
+gi merge [alias]/[branch]
+
+show he commi s ha changed file, even across renames
+
+merge a remo e branch in o your curren branch o bring i up o da e
+
+gi diff branchB...branchA
+
+gi push [alias] [branch]
+
+show he diff of wha is in branchA ha is no in branchB
+
+Transmi local branch commi s o he remo e reposi ory branch
+
+gi show [SHA]
+
+gi pull
+
+show any objec in Gi in human-readable forma 
+
+fe ch and merge any commi s from he racking remo e branch
+
+REWRITE HISTORY Rewri ing branches, upda ing commi s and clearing his ory
+
+TRACKING PATH CHANGES Versioning file removes and pa h changes
+
+gi rm [file]
+
+gi rebase [branch]
+
+dele e he file from projec and s age he removal for commi 
+
+apply any commi s of curren branch ahead of specified one
+
+gi mv [exis ing-pa h] [new-pa h]
+
+gi rese --hard [commi ]
+
+clear s aging area, rewri e working ree from specified commi 
+
+change an exis ing file pa h and s age he move
+
+gi log --s a -M
+
+show all commi logs wi h indica ion of any pa hs ha moved TEMPORARY COMMITS Temporarily s ore modified, racked files in order o change branches
+
+IGNORING PATTERNS Preven ing unin en ional s aging or commi ing of files
+
+gi s ash
+
+Save modified and s aged changes
+
+logs/ *.no es pa ern*/
+
+gi s ash lis 
+
+lis s ack-order of s ashed file changes
+
+gi s ash pop
+
+Save a file wi h desired pa erns as .gi ignore wi h ei her direc s ring ma ches or wildcard globs.
+
+wri e working from op of s ash s ack
+
+gi config --global core.excludesfile [file]
+
+gi s ash drop
+
+sys em wide ignore pa ern for all local reposi ories
+
+discard he changes from op of s ash s ack
+
+Educa ion
+
+Teach and learn be er, oge her. Gi Hub is free for s uden s and each- ers. Discoun s available for o her educa ional uses.
+
+educa ion@gi hub.com
+
+educa ion.gi hub.com

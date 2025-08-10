@@ -1,0 +1,102 @@
+:root {
+    --bg: #0b0c10;
+    --card: #121417;
+    --text: #e6edf3;
+    --muted: #9aa4af;
+    --primary: #4f8cff;
+    --border: #22262b;
+    --chip: #1a2233;
+    --green: #28d17c;
+    --red: #ff5c5c;
+  }
+  
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    background: radial-gradient(1000px 600px at 10% -10%, #1a2030, #0b0c10);
+    color: var(--text);
+  }
+  
+  .container { max-width: 980px; margin: 32px auto; padding: 0 16px; }
+  
+  .header {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .header h1 { margin: 0 0 6px 0; }
+  .muted { color: var(--muted); }
+  .small { font-size: 12px; }
+  .preline { white-space: pre-line; }
+  
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 16px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+  }
+  
+  h2 { margin: 0 0 12px 0; }
+  
+  form, .row {
+    display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
+  }
+  
+  input[type="file"],
+  input[type="text"],
+  input:not([type]) {
+    flex: 1;
+    min-width: 260px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #0f1216;
+    color: var(--text);
+  }
+  
+  button {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--primary);
+    color: white;
+    cursor: pointer;
+  }
+  button[disabled] { opacity: 0.5; cursor: not-allowed; }
+  
+  .answer, .question {
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin: 10px 0;
+    line-height: 1.55;
+  }
+  .question { background: #0f1216; }
+  .answer { background: #101824; }
+  
+  #chat { margin-top: 10px; }
+  #messages { display: flex; flex-direction: column; }
+  
+  .source-list { margin-top: 8px; }
+  .source-item {
+    display: inline-block;
+    padding: 6px 8px;
+    margin: 4px 6px 0 0;
+    border-radius: 999px;
+    background: var(--chip);
+    border: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+  
+  .summary { white-space: pre-line; line-height: 1.55; }
+  .preview summary { cursor: pointer; }
+  
+  .status-dot {
+    width: 12px; height: 12px; border-radius: 50%;
+    background: var(--red); border: 2px solid var(--border);
+  }
+  .status-dot.ok { background: var(--green); }
+  

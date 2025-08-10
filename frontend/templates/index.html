@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Career Coach (RAG)</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header card">
+      <div class="title">
+        <h1>AI Career Coach</h1>
+        <p class="muted">Upload your PDF résumé, then ask career/interview questions. Answers are grounded in your résumé with a best-practices fallback.</p>
+      </div>
+      <div class="status-dot" id="healthDot" title="Server status"></div>
+    </header>
+
+    <!-- Upload -->
+    <section class="card">
+      <h2>1) Upload Résumé (PDF)</h2>
+      <form id="uploadForm">
+        <input type="file" id="fileInput" accept="application/pdf" required />
+        <button type="submit" id="uploadBtn">Upload</button>
+      </form>
+      <pre id="uploadStatus" class="muted preline"></pre>
+    </section>
+
+    <!-- Summary / Preview -->
+    <section class="card" id="summaryCard" style="display:none;">
+      <h2>Résumé Summary</h2>
+      <div id="summaryText" class="summary"></div>
+      <details class="preview">
+        <summary>Show parsed preview</summary>
+        <pre id="previewText" class="preline"></pre>
+      </details>
+    </section>
+
+    <!-- Chat -->
+    <section class="card">
+      <h2>2) Ask a Question</h2>
+      <div class="row">
+        <input id="questionInput" placeholder="e.g., Summarize my resume into 4 bullets for a senior data engineer role." disabled />
+        <button id="askBtn" disabled>Ask</button>
+      </div>
+
+      <div id="chat">
+        <div id="messages"></div>
+      </div>
+    </section>
+
+    <footer class="muted small">
+      Tip: Try “Identify top 5 quantified achievements; if none, suggest data-driven rewrites.”
+    </footer>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
